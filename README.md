@@ -28,6 +28,7 @@ Profissional de **TI e Infraestrutura**, cursando **Análise e Desenvolvimento d
 | --- | --- | --- |
 | [n8n Job Alerts AI](https://github.com/mauriciiodev/n8n-job-alerts-ai) | Filtragem inteligente de vagas e envio de alertas pelo WhatsApp | n8n, Docker, Gemini, Evolution API |
 | [LabGuard Showcase](https://github.com/mauriciiodev/labguard-showcase) | Estudo de caso de gerenciamento, diagnóstico e auditoria de estações Windows | C#, .NET 8, WPF, SQLite, PowerShell |
+| [IT Automation Toolkit](https://github.com/mauriciiodev/it-automation-toolkit) | Scripts de diagnóstico local Windows (protótipo) | PowerShell |
 
 ---
 
