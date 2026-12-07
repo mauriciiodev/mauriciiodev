@@ -1,15 +1,32 @@
-### Olá, eu sou o Mauricio Fernandes 👋
+<div align="center">
 
-Profissional de **TI & Infraestrutura** focado em **Automação e Inteligência Artificial Aplicada**, cursando **Análise e Desenvolvimento de Sistemas**. 
+# Mauricio Fernandes
 
-Gosto de resolver problemas reais conectando infraestrutura sólida, automação de processos e sistemas web práticos.
+**TI & Infraestrutura · Automação · Inteligência Artificial Aplicada**
+
+Transformando problemas reais em soluções tecnológicas.
+
+</div>
 
 ---
 
-### 🎯 Foco atual
-- 🤖 Criando fluxos de automação e agentes com **n8n**, **Docker** e **APIs de IA**
-- 🖥️ Administração de redes, **Active Directory**, **GLPI**, **MikroTik** e automação via **PowerShell**
-- 🌐 Desenvolvimento de sistemas web, dashboards e ferramentas internas
+## Sobre mim
+
+Profissional de **TI e Infraestrutura**, cursando **Análise e Desenvolvimento de Sistemas**, com foco em administração de sistemas, automação de processos e integração de inteligência artificial.
+
+### Áreas de atuação
+
+- **Infraestrutura e suporte:** administração de redes, Active Directory, GLPI e MikroTik.
+- **Automação e IA:** workflows com n8n, Docker, PowerShell e integração de APIs.
+- **Desenvolvimento:** sistemas web, dashboards e ferramentas para otimização de processos.
+
+---
+
+## Projetos em destaque
+
+| Projeto | Solução | Tecnologias |
+| --- | --- | --- |
+| [n8n Job Alerts AI](https://github.com/mauriciiodev/n8n-job-alerts-ai) | Filtragem inteligente de vagas e envio de alertas pelo WhatsApp | n8n, Docker, Gemini, Evolution API |
 
 ---
 
