@@ -2,7 +2,7 @@
 
 # Mauricio Fernandes
 
-**TI & Infraestrutura · Automação de processos · IA aplicada**
+**TI & Infraestrutura · Automação de processos · Desenvolvimento assistido por IA**
 
 Soluções práticas para monitoramento de redes, administração de sistemas e diagnóstico de ambientes Windows.
 
@@ -13,9 +13,11 @@ Soluções práticas para monitoramento de redes, administração de sistemas e 
 
 ## Sobre mim
 
-Profissional de TI e infraestrutura, cursando Análise e Desenvolvimento de Sistemas. Meu foco é transformar necessidades do suporte e da operação de TI em ferramentas que facilitem diagnóstico, monitoramento e automação.
+Profissional de TI e infraestrutura, cursando Análise e Desenvolvimento de Sistemas, com interesse em suporte técnico, administração de sistemas e automação de processos.
 
-Tenho interesse em infraestrutura, suporte técnico, administração de sistemas, automação e integração de inteligência artificial.
+Utilizo inteligência artificial como ferramenta de apoio ao desenvolvimento de aplicações, combinando conhecimentos técnicos, testes práticos e documentação para transformar necessidades reais em soluções funcionais.
+
+Busco constantemente aprender novas tecnologias e desenvolver ferramentas que facilitem a rotina dos profissionais de TI.
 
 ## Projetos em destaque
 
